@@ -1,0 +1,6 @@
+{
+  "name": "Banking Doctor",
+  "description": "Diagnose why banking apps refuse to open for security reasons with plain-language explanations and fix guides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

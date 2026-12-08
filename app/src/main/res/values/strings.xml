@@ -1,0 +1,159 @@
+<resources>
+    <string name="app_name">Banking Doctor</string>
+    <string name="app_tagline">Device readiness diagnostics for banking apps</string>
+
+    <!-- Bottom Navigation & Top Bar -->
+    <string name="nav_scan">Scan</string>
+    <string name="nav_history">History</string>
+    <string name="nav_about">About</string>
+    <string name="nav_settings_cd">Open Settings</string>
+    <string name="nav_back_cd">Navigate back</string>
+
+    <!-- Bank Profile -->
+    <string name="bank_profile_empty_title">Select your banking app</string>
+    <string name="bank_profile_empty_subtitle">Pick your bank app to check its Google Play install source, version, updates, and launch it after fixing issues.</string>
+    <string name="bank_profile_pick_button">Choose App</string>
+    <string name="bank_profile_change_button">Change</string>
+    <string name="bank_profile_clear_cd">Remove selected banking app</string>
+    <string name="bank_profile_picker_title">Choose Your Banking App</string>
+    <string name="bank_profile_search_placeholder">Search installed apps…</string>
+    <string name="bank_profile_loading_apps">Loading installed apps…</string>
+    <string name="bank_profile_no_apps_found">No matching installed apps found.</string>
+    <string name="bank_profile_finance_badge">Finance</string>
+    <string name="bank_profile_version_label">Version %1$s</string>
+    <string name="bank_profile_play_verified">Google Play</string>
+    <string name="bank_profile_not_play">Not from Play Store</string>
+    <string name="bank_profile_updated_days">Updated %1$d day(s) ago</string>
+    <string name="bank_profile_updated_today">Updated today</string>
+    <string name="bank_profile_outdated_note">Last updated %1$d days ago. Old banking app versions often fail new security checks—open Google Play to check for an update.</string>
+    <string name="bank_profile_sideload_note">This banking app was not installed from Google Play. Reinstall it directly from Google Play to avoid integrity failures.</string>
+    <string name="bank_profile_check_update_button">Play Store Update</string>
+    <string name="bank_profile_launch_button">Open %1$s</string>
+    <string name="bank_profile_launch_generic">Pick a Banking App to Launch</string>
+    <string name="bank_profile_launch_failed">Could not open that banking app.</string>
+    <string name="bank_profile_play_store_failed">Could not open Google Play Store.</string>
+
+    <!-- Quick Fix Checklist -->
+    <string name="checklist_title">Quick Fix Checklist</string>
+    <string name="checklist_subtitle">Follow these steps in order, then launch your bank app.</string>
+
+    <!-- Scan Screen -->
+    <string name="scan_screen_title">Banking Doctor</string>
+    <string name="scan_empty_headline">Ready for a security checkup</string>
+    <string name="scan_empty_subtitle">Scan your device to spot common settings and environment signals that cause banking apps to block access, with plain-language steps to resolve them.</string>
+    <string name="scan_run_button">Run Scan</string>
+    <string name="scan_rescan_button">Re-scan</string>
+    <string name="scan_share_button">Share</string>
+    <string name="scan_share_subject">Banking Doctor Diagnostic Report</string>
+    <string name="scan_share_failed">No app available to share this report.</string>
+    <string name="scan_reset_button">Clear</string>
+    <string name="scan_running_headline">Running diagnostics…</string>
+    <string name="scan_running_subtitle">Executing %1$d security checks in parallel on this device.</string>
+    <string name="scan_error_headline">Unable to run scan</string>
+    <string name="scan_error_open_settings">Open Settings</string>
+    <string name="scan_error_retry">Try Again</string>
+    <string name="scan_hero_cd">Banking Doctor security shield and stethoscope illustration</string>
+    <string name="scan_results_section_title">Check Results</string>
+    <string name="scan_overall_summary_label">Overall Status</string>
+    <string name="scan_last_checked">Checked %1$s</string>
+    <string name="scan_most_likely_cause_label">Most likely cause</string>
+    <string name="scan_most_likely_device_integrity_title">Play Integrity: Device integrity failed</string>
+    <string name="scan_most_likely_device_integrity_subtitle">The system itself is flagged (root, unlocked bootloader, custom ROM, or modified OS). Settings changes alone won\'t fix this.</string>
+    <string name="scan_unknown_count_pill">%1$d unknown</string>
+    <string name="scan_user_control_note">Banking Doctor can never change your settings silently. Every Fix button opens Android Settings so you make the change yourself, and the affected check re-runs automatically when you return.</string>
+    <string name="scan_fallback_manual_path_title">Opened general Settings</string>
+    <string name="scan_fallback_manual_path_body">Go to: %1$s</string>
+    <string name="scan_fallback_dismiss_cd">Dismiss manual path notice</string>
+    <string name="scan_fallback_snackbar">Opened Settings. Follow: %1$s</string>
+
+    <!-- Status Labels -->
+    <string name="status_pass">Pass</string>
+    <string name="status_warning">Warning</string>
+    <string name="status_fail">Fail</string>
+    <string name="status_unknown">Unknown</string>
+
+    <!-- Overall Headlines -->
+    <string name="overall_pass_title">Looking healthy</string>
+    <string name="overall_pass_desc">No banking blockers were detected across the checked signals.</string>
+    <string name="overall_warning_title">Attention recommended</string>
+    <string name="overall_warning_desc">Some settings or apps may trigger warnings in stricter banking apps.</string>
+    <string name="overall_fail_title">Banking blockers found</string>
+    <string name="overall_fail_desc">One or more issues will likely stop banking apps from opening.</string>
+    <string name="overall_unknown_title">Inconclusive checkup</string>
+    <string name="overall_unknown_desc">Some diagnostic signals could not be verified on this device.</string>
+
+    <!-- Risk Levels -->
+    <string name="risk_low">Low Risk</string>
+    <string name="risk_medium">Medium Risk</string>
+    <string name="risk_high">High Risk</string>
+
+    <!-- Check Card & Actions -->
+    <string name="check_fix_instructions_label">How to fix</string>
+    <string name="check_fix_button">Fix</string>
+    <string name="check_uninstall_button">Uninstall</string>
+    <string name="check_flagged_apps_title">Flagged Apps (%1$d)</string>
+    <string name="check_verdict_breakdown_title">Integrity Verdicts</string>
+    <string name="check_rechecking_label">Re-checking…</string>
+    <string name="check_expand_cd">Expand check details</string>
+    <string name="check_collapse_cd">Collapse check details</string>
+    <string name="check_app_icon_cd">App icon for %1$s</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_screen_title">Settings</string>
+    <string name="settings_checks_title">Diagnostic Checks</string>
+    <string name="settings_checks_subtitle">Toggle individual security checks on or off (%1$d of %2$d enabled).</string>
+    <string name="settings_checks_enable_all">Enable All</string>
+    <string name="pi_settings_title">Google Play Integrity</string>
+    <string name="pi_settings_status_configured">Configured (Project #%1$d)</string>
+    <string name="pi_settings_status_not_configured">Not configured</string>
+    <string name="pi_settings_intro">Paste your numeric Google Cloud project number linked to the Play Integrity API. Because Google encrypts integrity tokens for security, you can also configure a backend decoder endpoint to view decoded Basic, Device, and Strong verdicts.</string>
+    <string name="pi_settings_project_number_label">Google Cloud Project Number</string>
+    <string name="pi_settings_project_number_placeholder">e.g. 123456789012</string>
+    <string name="pi_settings_project_number_helper">Numeric Project Number from Google Cloud Console (not Project ID).</string>
+    <string name="pi_settings_decoder_url_label">Verdict Decoder Server URL (Optional)</string>
+    <string name="pi_settings_decoder_url_placeholder">https://your-server.example.com/decode-integrity</string>
+    <string name="pi_settings_decoder_url_helper">POST endpoint calling playintegrity.googleapis.com/v1/{pkg}:decodeIntegrityToken and returning tokenPayloadExternal JSON.</string>
+    <string name="pi_settings_save_button">Save</string>
+    <string name="pi_settings_clear_button">Clear</string>
+    <string name="pi_settings_saved_snackbar">Play Integrity settings saved</string>
+    <string name="pi_settings_cleared_snackbar">Play Integrity settings cleared</string>
+    <string name="pi_settings_guide_title">How to link a Google Cloud project</string>
+    <string name="pi_settings_guide_step_1">Open Google Cloud Console, select or create a project, and enable the "Google Play Integrity API" under APIs &amp; Services.</string>
+    <string name="pi_settings_guide_step_2">In Google Cloud Console → Project Settings, copy the numeric Project Number and paste it above.</string>
+    <string name="pi_settings_guide_step_3">In Google Play Console → Release → Setup → App integrity, link your app to that same Google Cloud project.</string>
+    <string name="pi_settings_guide_step_4">To decode encrypted tokens into Basic, Device, and Strong verdicts, create a service account with Play Integrity access on your server and paste your decoder endpoint URL above.</string>
+
+    <!-- History Screen -->
+    <string name="history_screen_title">Scan History</string>
+    <string name="history_empty_headline">No scans recorded yet</string>
+    <string name="history_empty_subtitle">Run your first security checkup on the Scan tab. Every scan is saved locally on your device so you can compare progress over time.</string>
+    <string name="history_go_to_scan">Go to Scan</string>
+    <string name="history_clear_all">Clear All</string>
+    <string name="history_report_checks_summary">%1$d fail · %2$d warn · %3$d pass</string>
+    <string name="history_report_detail_title">Scan Report</string>
+    <string name="history_fixed_badge">%1$d fixed since last scan</string>
+    <string name="history_new_issues_badge">%1$d new issue(s)</string>
+    <string name="history_no_change_badge">No change since previous scan</string>
+    <string name="history_comparison_title">Fixed since last time</string>
+    <string name="history_comparison_new_title">New since previous scan</string>
+    <string name="history_delete_report_cd">Delete this scan report</string>
+    <string name="history_share_report_cd">Share sanitized text report</string>
+
+    <!-- About Screen -->
+    <string name="about_screen_title">About</string>
+    <string name="about_hero_title">Banking Doctor</string>
+    <string name="about_hero_subtitle">Plain-language security diagnostics for mobile banking readiness.</string>
+    <string name="about_settings_card_title">Settings &amp; Check Configuration</string>
+    <string name="about_settings_card_subtitle">Toggle checks on/off, set Play Integrity project number, and choose theme</string>
+    <string name="about_purpose_title">Why banking apps refuse to open</string>
+    <string name="about_purpose_body">Many banking apps enforce strict security checks—such as Play Integrity, root detection, developer options, USB debugging, mock locations, VPNs, accessibility services, overlays, remote-access tools, and sideloaded APKs. When a check fails, apps often close without explaining why. Banking Doctor translates those signals into clear explanations and direct Settings shortcuts.</string>
+    <string name="about_privacy_title">100% On-Device Privacy</string>
+    <string name="about_privacy_body">Everything runs locally on your phone and nothing is uploaded. Your scan history is stored exclusively on this device in a private local database, Banking Doctor never changes settings silently, and exported text reports exclude personal identifiers and full app inventories.</string>
+    <string name="about_appearance_title">Appearance</string>
+    <string name="about_theme_system">System</string>
+    <string name="about_theme_light">Light</string>
+    <string name="about_theme_dark">Dark</string>
+    <string name="about_foundation_title">Diagnostic Engine</string>
+    <string name="about_foundation_body">Parallel on-device ScanEngine running up to 12 security checks: Google Play Integrity, Developer Options, USB &amp; Wireless Debugging, Root (Best-Effort), Mock Location, VPN, Accessibility Services, Overlay Apps, Remote Control Apps, Sideloaded Apps, System &amp; Play Updates, and Screen Recording / Mirroring.</string>
+    <string name="about_version_label">Version %1$s</string>
+</resources>
